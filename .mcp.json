@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "beem-dna": {
+      "command": "uv",
+      "args": ["run", "python", "-m", "src.mcp_server"],
+      "env": {
+        "POC_MEMBER_ID": "M12345"
+      }
+    }
+  }
+}

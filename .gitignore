@@ -1,0 +1,23 @@
+# Local secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Junction to Fiserv reference materials (lives outside the repo)
+reference/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs / scratch
+*.log
+scratch/

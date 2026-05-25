@@ -1,0 +1,29 @@
+[project]
+name = "core-conversational-agent"
+version = "0.1.0"
+description = "POC: MCP server exposing mocked Fiserv DNA + Adjudicator. Driven by Claude Code."
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.2.0",
+    "pydantic>=2.8.0",
+    "httpx>=0.28.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+# This project uses `uv` for package + environment management.
+# - Set up:  uv sync         (creates .venv, installs from pyproject + uv.lock)
+# - Run:     uv run <cmd>     (or `.venv\Scripts\python.exe ...` directly)
+# - Add dep: uv add <pkg>
+# Do NOT use plain pip + venv for this project.
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
