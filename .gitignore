@@ -6,6 +6,9 @@
 # Junction to Fiserv reference materials (lives outside the repo)
 reference/
 
+# Junction to central MCP library (lives outside the repo)
+.claude/mcp/
+
 # Python
 __pycache__/
 *.py[cod]

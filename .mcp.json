@@ -1,8 +1,12 @@
 {
   "mcpServers": {
     "beem-dna": {
+      "type": "stdio",
       "command": "uv",
-      "args": ["run", "python", "-m", "src.mcp_server"],
+      "args": [
+        "--directory", ".claude/mcp/beem-dna",
+        "run", "python", "-m", "beem_dna.server"
+      ],
       "env": {
         "POC_MEMBER_ID": "M12345"
       }
