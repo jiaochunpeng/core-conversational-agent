@@ -9,6 +9,9 @@ reference/
 # Junction to central MCP library (lives outside the repo)
 .claude/mcp/
 
+# Junctions to central skills library (live outside the repo)
+.claude/skills/
+
 # Python
 __pycache__/
 *.py[cod]
