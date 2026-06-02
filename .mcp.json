@@ -4,11 +4,12 @@
       "type": "stdio",
       "command": "uv",
       "args": [
-        "--directory", ".claude/mcp/beem-dna",
+        "--directory", "C:/Users/jjiao/.agents/mcp/beem-dna",
         "run", "python", "-m", "beem_dna.server"
       ],
       "env": {
-        "POC_MEMBER_ID": "M12345"
+        "POC_MEMBER_ID": "M12345",
+        "BEEM_DNA_MODE": "live"
       }
     }
   }
